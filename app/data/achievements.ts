@@ -46,6 +46,6 @@ export const achievements: Achievement[] = [
   {
     index: '06', title: 'Date My Family Uganda', role: 'Production Manager', format: 'Format Television',
     description: 'Cross-border production management leading technical crews, casting operations, and multi-location field shoots across Uganda.',
-    imageAlt: 'Date My Family Uganda', tag: 'Broadcast Production Management',
+    image: '/assets/work/posters/date-my-family-uganda.jpg', imageAlt: 'Date My Family Uganda show poster', tag: 'Broadcast Production Management',
   },
 ]
